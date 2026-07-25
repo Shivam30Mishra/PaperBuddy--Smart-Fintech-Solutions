@@ -4,7 +4,7 @@
 -- ============================================================================
 
 CREATE TABLE subjects (
-    id UUID PRIMARY KEY DEFAULT uuid_generate_v4(),
+    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
 
     school_id UUID NOT NULL REFERENCES schools(id) ON DELETE CASCADE,
 
